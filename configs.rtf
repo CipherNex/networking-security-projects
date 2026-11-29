@@ -1,0 +1,237 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 R1>en\
+R1#\
+R1#show running-config\
+Building configuration...\
+\
+Current configuration : 1122 bytes\
+!\
+version 15.1\
+no service timestamps log datetime msec\
+no service timestamps debug datetime msec\
+no service password-encryption\
+!\
+hostname R1\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+ip cef\
+no ipv6 cef\
+!\
+!\
+!\
+!\
+license udi pid CISCO2911/K9 sn FTX15248MP4-\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+!\
+spanning-tree mode pvst\
+!\
+!\
+!\
+!\
+!\
+!\
+interface GigabitEthernet0/0\
+ no ip address\
+ duplex auto\
+ speed auto\
+!\
+interface GigabitEthernet0/0.10\
+ encapsulation dot1Q 10\
+ ip address 192.168.10.1 255.255.255.0\
+!\
+interface GigabitEthernet0/0.20\
+ encapsulation dot1Q 20\
+ ip address 192.168.20.1 255.255.255.0\
+ ip access-group GUEST-TO-SERVERS in\
+!\
+interface GigabitEthernet0/0.30\
+ encapsulation dot1Q 30\
+ ip address 192.168.30.1 255.255.255.0\
+!\
+interface GigabitEthernet0/1\
+ no ip address\
+ duplex auto\
+ speed auto\
+ shutdown\
+!\
+interface GigabitEthernet0/2\
+ no ip address\
+ duplex auto\
+ speed auto\
+ shutdown\
+!\
+interface Vlan1\
+ no ip address\
+ shutdown\
+!\
+ip classless\
+!\
+ip flow-export version 9\
+!\
+!\
+ip access-list extended GUEST-TO-SERVERS\
+ deny ip 192.168.20.0 0.0.0.255 192.168.30.0 0.0.0.255\
+ permit ip any any\
+!\
+!\
+!\
+!\
+!\
+line con 0\
+!\
+line aux 0\
+!\
+line vty 0 4\
+ login\
+!\
+!\
+!\
+end\
+\
+\
+R1# \
+\
+\
+\
+\
+\
+\
+\pard\pardeftab720\partightenfactor0
+\cf0 SW1>\
+SW1>\
+SW1>en\
+SW1#\
+SW1#show running-config\
+Building configuration...\
+\
+Current configuration : 1406 bytes\
+!\
+version 15.0\
+no service timestamps log datetime msec\
+no service timestamps debug datetime msec\
+no service password-encryption\
+!\
+hostname SW1\
+!\
+!\
+!\
+!\
+!\
+!\
+spanning-tree mode pvst\
+spanning-tree extend system-id\
+!\
+interface FastEthernet0/1\
+ switchport access vlan 10\
+ switchport mode access\
+!\
+interface FastEthernet0/2\
+ switchport access vlan 10\
+ switchport mode access\
+!\
+interface FastEthernet0/3\
+ switchport access vlan 20\
+ switchport mode access\
+!\
+interface FastEthernet0/4\
+ switchport access vlan 20\
+ switchport mode access\
+!\
+interface FastEthernet0/5\
+ switchport access vlan 30\
+ switchport mode access\
+!\
+interface FastEthernet0/6\
+ switchport access vlan 30\
+ switchport mode access\
+!\
+interface FastEthernet0/7\
+!\
+interface FastEthernet0/8\
+!\
+interface FastEthernet0/9\
+!\
+interface FastEthernet0/10\
+!\
+interface FastEthernet0/11\
+!\
+interface FastEthernet0/12\
+!\
+interface FastEthernet0/13\
+!\
+interface FastEthernet0/14\
+!\
+interface FastEthernet0/15\
+!\
+interface FastEthernet0/16\
+!\
+interface FastEthernet0/17\
+!\
+interface FastEthernet0/18\
+!\
+interface FastEthernet0/19\
+!\
+interface FastEthernet0/20\
+!\
+interface FastEthernet0/21\
+!\
+interface FastEthernet0/22\
+!\
+interface FastEthernet0/23\
+!\
+interface FastEthernet0/24\
+!\
+interface GigabitEthernet0/1\
+ switchport mode trunk\
+!\
+interface GigabitEthernet0/2\
+!\
+interface Vlan1\
+ no ip address\
+ shutdown\
+!\
+!\
+!\
+!\
+line con 0\
+!\
+line vty 0 4\
+ login\
+line vty 5 15\
+ login\
+!\
+!\
+!\
+!\
+end\
+\
+\
+SW1# \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+}
