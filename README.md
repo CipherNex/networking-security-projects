@@ -1,3 +1,11 @@
+# Networking & Security Projects
+
+| Project | Description |
+|---------|-------------|
+| [Secure Office Network](#secure-office-network-vlan-segmentation-with-acl) | VLANs, trunking, inter-VLAN routing, and an ACL (Cisco Packet Tracer) |
+| [Wireshark Traffic Analysis](wireshark-analysis.md) | DNS, TCP handshake, and plaintext HTTP analysis |
+
+---
 # Secure Office Network: VLAN Segmentation with ACL
 
 Designed and configured a segmented office network in Cisco Packet Tracer.
