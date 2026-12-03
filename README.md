@@ -1,3 +1,4 @@
+| [SOC Lab: Attack & Detection](soc-lab/incident-report.rtf) | Simulated SSH brute-force attack (Kali/Hydra) and detected it via log analysis (Ubuntu Server) |
 # Networking & Security Projects
 
 | Project | Description |
