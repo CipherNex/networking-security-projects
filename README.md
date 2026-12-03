@@ -4,7 +4,7 @@
 |---------|-------------|
 | [Secure Office Network](#secure-office-network-vlan-segmentation-with-acl) | VLANs, trunking, inter-VLAN routing, and an ACL (Cisco Packet Tracer) |
 | [Wireshark Traffic Analysis](wireshark-analysis.md) | DNS, TCP handshake, and plaintext HTTP analysis |
-| [SOC Lab: Attack & Detection](soc-lab/incident-report.rtf) | Simulated SSH brute-force attack (Kali/Hydra) and detected it via log analysis (Ubuntu Server) |
+| [SOC Lab: Attack & Detection](soc-lab/incident-report.md) | Simulated SSH brute-force attack (Kali/Hydra) and detected it via log analysis (Ubuntu Server) |
 
 ---
 # Secure Office Network: VLAN Segmentation with ACL
